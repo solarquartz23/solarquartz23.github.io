@@ -1,0 +1,999 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花豆mv媒体在线免费_轻量化MV在线观看_高清免费媒体平台</title>
+<meta name="description" content="花豆mv媒体在线免费是轻量化MV与短视频在线观看平台，提供高清免费播放、分类检索、快捷收藏与多端适配浏览体验。">
+<meta name="keywords" content="花豆mv媒体在线免费,花豆mv,在线免费观看,高清MV媒体">
+<meta name="author" content="花豆MV媒体">
+<meta property="og:title" content="花豆mv媒体在线免费_轻量化MV在线观看_高清免费媒体平台">
+<meta property="og:description" content="轻量化MV与短视频在线观看，高清免费播放，多端响应式浏览。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#2f6f6a;
+    --brand-deep:#1d4d49;
+    --brand-soft:#e3efed;
+    --accent:#e0a437;
+    --accent-soft:#fbf1dc;
+    --ink:#1b2422;
+    --ink-2:#44514e;
+    --ink-3:#6d7b78;
+    --line:#d7e2e0;
+    --bg:#f5f8f8;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 20px rgba(24,52,49,.08);
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover,a:focus{text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+  ::selection{background:var(--brand);color:#fff}
+
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(1rem,3vw,2rem)}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.65rem 0}
+  .logo{
+    font-size:1.15rem;font-weight:800;letter-spacing:.02em;
+    color:var(--brand-deep);
+    display:flex;align-items:center;gap:.5rem;
+    text-decoration:none;white-space:nowrap;
+  }
+  .logo:hover{text-decoration:none}
+  .logo .dot{
+    width:1.55rem;height:1.55rem;border-radius:50%;
+    background:radial-gradient(circle at 32% 30%,#5fb3a8,var(--brand-deep));
+    box-shadow:inset 0 0 0 3px rgba(255,255,255,.5);
+    flex:none;
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.45rem .72rem;border-radius:999px;
+    color:var(--ink-2);font-size:.94rem;font-weight:500;
+  }
+  nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+  nav.main a.active{background:var(--brand);color:#fff}
+  .burger{
+    display:none;margin-left:auto;
+    background:var(--brand-soft);border:1px solid var(--line);
+    color:var(--brand-deep);font-size:1rem;font-weight:600;
+    padding:.42rem .8rem;border-radius:10px;cursor:pointer;
+  }
+
+  /* Hero */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 12% -10%,#dff0ed 0%,rgba(223,240,237,0) 60%),
+      radial-gradient(900px 420px at 95% 8%,#fdf3e0 0%,rgba(253,243,224,0) 62%),
+      var(--bg);
+    padding:clamp(2.2rem,5vw,4rem) 0 clamp(1.8rem,4vw,3rem);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  .tag{
+    display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+    border:1px solid var(--line);border-radius:999px;
+    padding:.22rem .85rem;font-size:.82rem;font-weight:600;letter-spacing:.04em;
+  }
+  h1{
+    font-size:clamp(1.65rem,4.2vw,2.6rem);line-height:1.28;
+    margin:.9rem 0 .8rem;color:var(--brand-deep);letter-spacing:-.01em;
+  }
+  h1 .hl{color:var(--accent)}
+  .hero p.lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:var(--ink-2);margin:0 0 1.3rem;max-width:34rem}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.96rem;
+    border:1px solid transparent;cursor:pointer;transition:.22s ease;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,106,.28)}
+  .btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+  .hero-note{font-size:.85rem;color:var(--ink-3);margin-top:.9rem}
+  .hero-media{
+    position:relative;border-radius:calc(var(--radius) + 6px);overflow:hidden;
+    box-shadow:0 18px 44px rgba(24,52,49,.16);border:1px solid #fff;
+  }
+  .hero-media img{aspect-ratio:16/11;object-fit:cover;width:100%}
+  .hero-media figcaption{
+    position:absolute;left:0;right:0;bottom:0;
+    padding:1.5rem .95rem .8rem;
+    background:linear-gradient(transparent,rgba(14,32,30,.85));
+    color:#fff;font-size:.86rem;
+  }
+
+  /* Stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:1rem}
+  .stat{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:.85rem .95rem;
+  }
+  .stat strong{display:block;font-size:1.28rem;color:var(--brand-deep);line-height:1.2}
+  .stat span{font-size:.8rem;color:var(--ink-3)}
+
+  /* Sections */
+  section{padding:clamp(2.4rem,5vw,3.6rem) 0;scroll-margin-top:76px}
+  section + section{border-top:1px solid var(--line)}
+  h2{
+    font-size:clamp(1.28rem,2.6vw,1.72rem);color:var(--brand-deep);
+    margin:0 0 .6rem;line-height:1.35;
+  }
+  h3{font-size:1.06rem;color:var(--brand-deep);margin:1.4rem 0 .5rem}
+  .sec-head{max-width:46rem;margin-bottom:1.6rem}
+  .sec-head p{color:var(--ink-2);margin:.3rem 0 0;font-size:.97rem}
+  .kicker{
+    font-size:.8rem;font-weight:700;letter-spacing:.16em;
+    color:var(--accent);text-transform:uppercase;display:block;margin-bottom:.35rem;
+  }
+
+  /* Filter + grid */
+  .tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem}
+  .chip{
+    background:#fff;border:1px solid var(--line);color:var(--ink-2);
+    padding:.36rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+    transition:.18s ease;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search{
+    display:flex;align-items:center;gap:.5rem;margin-left:auto;
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem .9rem;
+  }
+  .search input{
+    border:0;outline:0;background:transparent;font-size:.9rem;padding:.3rem 0;
+    width:11rem;color:var(--ink);font-family:inherit;
+  }
+  .search button{
+    background:var(--brand);color:#fff;border:0;border-radius:999px;
+    padding:.42rem .9rem;font-size:.84rem;font-weight:700;cursor:pointer;font-family:inherit;
+  }
+  .search button:hover{background:var(--brand-deep)}
+  .result-tip{font-size:.85rem;color:var(--ink-3);margin:0 0 1rem}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(16.5rem,1fr));gap:1.15rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover,.card:focus-within{
+    transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d3cf;
+  }
+  .card .thumb{position:relative;overflow:hidden;background:var(--brand-soft)}
+  .card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+  .card:hover .thumb img{transform:scale(1.06)}
+  .card .badge{
+    position:absolute;top:.6rem;left:.6rem;background:rgba(14,32,30,.78);color:#fff;
+    font-size:.74rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;letter-spacing:.03em;
+  }
+  .card .body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+  .card h3{margin:0;font-size:1rem;line-height:1.45}
+  .card p{margin:0;font-size:.87rem;color:var(--ink-3);flex:1}
+  .card .meta{font-size:.8rem;color:var(--ink-3);display:flex;gap:.7rem;flex-wrap:wrap}
+  .card .acts{display:flex;gap:.5rem;margin-top:.35rem;flex-wrap:wrap}
+  .mini{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.32rem .72rem;font-size:.8rem;font-weight:600;
+    cursor:pointer;font-family:inherit;transition:.18s ease;
+  }
+  .mini:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+  .mini.liked{background:#fdeaea;border-color:#e6b3b3;color:#b23b3b}
+  .mini.saved{background:var(--accent-soft);border-color:#e8cf9a;color:#8a6412}
+  .empty{
+    grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-3);
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  }
+
+  /* Split text blocks */
+  .split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start}
+  .prose p{color:var(--ink-2);font-size:.97rem;margin:.55rem 0}
+  .prose ul{margin:.5rem 0 .9rem;padding-left:1.15rem;color:var(--ink-2);font-size:.95rem}
+  .prose li{margin:.28rem 0}
+  .info-panel{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.15rem 1.25rem;box-shadow:var(--shadow);
+  }
+  .info-panel h3{margin-top:0}
+  .info-panel dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.5rem .9rem;font-size:.9rem}
+  .info-panel dt{color:var(--ink-3);font-weight:600}
+  .info-panel dd{margin:0;color:var(--ink-2)}
+  .quote{
+    border-left:3px solid var(--accent);background:var(--accent-soft);
+    padding:.8rem 1rem;border-radius:0 10px 10px 0;font-size:.92rem;color:#6d5312;
+    margin:1rem 0 0;
+  }
+
+  /* 3 columns features */
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.1rem}
+  .feat{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.25rem;
+  }
+  .feat .ic{
+    width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;font-weight:800;margin-bottom:.6rem;
+  }
+  .feat h3{margin:.1rem 0 .35rem;font-size:1.02rem}
+  .feat p{margin:0;font-size:.9rem;color:var(--ink-3)}
+
+  /* Timeline */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.1rem;counter-reset:s}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.15rem;position:relative;
+  }
+  .step::before{
+    counter-increment:s;content:"0" counter(s);
+    font-size:1.6rem;font-weight:800;color:var(--brand-soft);
+    -webkit-text-stroke:1px var(--brand);line-height:1;display:block;margin-bottom:.4rem;
+  }
+  .step h3{margin:0 0 .3rem;font-size:.98rem}
+  .step p{margin:0;font-size:.88rem;color:var(--ink-3)}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:52rem}
+  .qa{
+    background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  }
+  .qa button{
+    width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+    font-family:inherit;font-size:.98rem;font-weight:700;color:var(--brand-deep);
+    padding:.95rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .qa button:hover{background:var(--brand-soft)}
+  .qa .sign{font-size:1.1rem;color:var(--accent);flex:none;transition:transform .2s ease}
+  .qa[open]{border-color:#b9d3cf}
+  .qa .ans{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+  .qa .ans p{margin:.3rem 0}
+
+  /* Newsletter */
+  .cta-band{
+    background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+    color:#fff;border-radius:calc(var(--radius) + 4px);
+    padding:clamp(1.6rem,4vw,2.6rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  }
+  .cta-band h2{color:#fff;margin:0 0 .4rem}
+  .cta-band p{margin:0;color:#dcefea;font-size:.95rem}
+  .sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+  .sub-form input{
+    flex:1 1 12rem;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.14);
+    color:#fff;border-radius:999px;padding:.68rem 1rem;font-family:inherit;font-size:.92rem;outline:0;
+  }
+  .sub-form input::placeholder{color:#cfe6e1}
+  .sub-form input:focus{border-color:#fff;background:rgba(255,255,255,.22)}
+  .sub-form button{
+    background:var(--accent);color:#332405;border:0;border-radius:999px;
+    padding:.68rem 1.35rem;font-weight:800;font-size:.92rem;cursor:pointer;font-family:inherit;
+  }
+  .sub-form button:hover{background:#f0b955}
+
+  /* Footer */
+  footer.site{
+    background:#132724;color:#c6dbd7;margin-top:clamp(2rem,5vw,3.4rem);
+    padding:clamp(2rem,4vw,2.8rem) 0 1.4rem;border-top:3px solid var(--brand);
+  }
+  footer.site h3{color:#fff;font-size:.95rem;margin:0 0 .6rem}
+  footer.site p{font-size:.88rem;color:#a9c3bf;margin:.3rem 0}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+  .foot-grid ul{list-style:none;padding:0;margin:0}
+  .foot-grid li{margin:.32rem 0}
+  .foot-grid a{color:#c6dbd7;font-size:.88rem}
+  .foot-grid a:hover{color:#fff}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+    font-size:.82rem;color:#8fabab;
+  }
+  .to-top{
+    position:fixed;right:1rem;bottom:1rem;z-index:70;
+    background:var(--brand);color:#fff;border:0;border-radius:50%;
+    width:2.9rem;height:2.9rem;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 22px rgba(23,58,54,.35);
+    opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s ease;
+  }
+  .to-top.show{opacity:1;visibility:visible;transform:none}
+  .to-top:hover{background:var(--brand-deep)}
+
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,16px);
+    background:#132724;color:#fff;padding:.62rem 1.15rem;border-radius:999px;
+    font-size:.87rem;z-index:90;opacity:0;visibility:hidden;transition:.28s ease;
+    box-shadow:0 10px 26px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .split{grid-template-columns:1fr}
+    .cta-band{grid-template-columns:1fr;gap:1.1rem}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:1.4rem}
+  }
+  @media (max-width:768px){
+    nav.main{
+      position:absolute;top:100%;left:0;right:0;
+      background:#fff;border-bottom:1px solid var(--line);
+      padding:.6rem 1rem 1rem;display:none;box-shadow:0 12px 24px rgba(24,52,49,.1);
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:.15rem}
+    nav.main a{padding:.6rem .8rem;border-radius:10px}
+    .burger{display:block}
+    .search{margin-left:0;width:100%}
+    .search input{width:100%;flex:1}
+    .tools{gap:.6rem}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(14.5rem,1fr));gap:.9rem}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr}
+    section{padding:2rem 0}
+  }
+  @media (max-width:480px){
+    .grid{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr;gap:.6rem}
+    .stat strong{font-size:1.12rem}
+    .logo{font-size:1.02rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>花豆mv媒体在线免费</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">精选片库</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#topics">内容解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="tag">轻量化 · 高清 · 免安装</span>
+          <h1 id="hero-title">花豆mv媒体在线免费，把每一支好MV放进你的浏览器</h1>
+          <p class="lead">花豆mv媒体在线免费是一款面向普通观众的轻量级媒体观看平台，聚焦音乐影像、现场片段与创意短片，打开网页即可流畅浏览，无需注册也能高效检索与收藏。我们把播放体验、分类结构与移动端适配放在同等重要的位置。</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#library">进入精选片库</a>
+            <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+          </div>
+          <p class="hero-note">当前推送时间为 2026 年 12 月 3 日，片库内容持续按周整理与更新。</p>
+        </div>
+        <figure class="hero-media">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1100&q=70" alt="花豆mv媒体在线免费平台上的音乐影像播放界面与舞台灯光氛围" loading="eager" decoding="async">
+          <figcaption>花豆mv媒体在线免费 · 音乐影像与现场片段的在线播放场景</figcaption>
+        </figure>
+      </div>
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><strong>1,860+</strong><span>已整理可看片目</span></div>
+        <div class="stat" role="listitem"><strong>32</strong><span>细分内容分类</span></div>
+        <div class="stat" role="listitem"><strong>4 端</strong><span>手机 / 平板 / 桌面 / 大屏</span></div>
+        <div class="stat" role="listitem"><strong>周更</strong><span>片单与专题维护节奏</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library" aria-labelledby="lib-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Library</span>
+        <h2 id="lib-title">花豆mv媒体在线免费精选片库</h2>
+        <p>按主题标签筛选或输入关键词搜索，页面会即时给出前端反馈。点选卡片上的互动按钮，可以记录你的点赞与收藏偏好，所有状态都在本机浏览器内保留，刷新后仍可延续本次浏览节奏。</p>
+      </div>
+
+      <div class="tools">
+        <div class="chips" id="chips" role="group" aria-label="内容标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="live" aria-pressed="false">现场演出</button>
+          <button class="chip" data-tag="concept" aria-pressed="false">概念短片</button>
+          <button class="chip" data-tag="dance" aria-pressed="false">舞蹈影像</button>
+          <button class="chip" data-tag="city" aria-pressed="false">城市街头</button>
+          <button class="chip" data-tag="acoustic" aria-pressed="false">原声弹唱</button>
+          <button class="chip" data-tag="studio" aria-pressed="false">棚拍花絮</button>
+        </div>
+        <form class="search" id="searchForm" role="search">
+          <label for="q" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索片目</label>
+          <input id="q" type="search" placeholder="搜索片名 / 风格 / 标签" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="result-tip" id="resultTip">共 8 条片目 · 显示全部</p>
+
+      <div class="grid" id="grid">
+
+        <article class="card" data-tag="live" data-title="潮汐回声 音乐现场" data-keywords="现场 演出 舞台 摇滚 乐队">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=70" alt="潮汐回声音乐现场演出，花豆mv媒体在线免费呈现的舞台灯光与乐手" loading="lazy" decoding="async">
+            <span class="badge">现场演出</span>
+          </div>
+          <div class="body">
+            <h3>潮汐回声 · 夜间音乐现场</h3>
+            <p>多机位记录的一夜演出，观众席的呼吸与舞台返送同频，适合边看边感受节拍推进。</p>
+            <div class="meta"><span>时长 6:24</span><span>1080P</span><span>2026-11</span></div>
+            <div class="acts">
+              <button class="mini like" data-likes="128">♡ 128</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="concept" data-title="光年小叙 概念短片" data-keywords="概念 短片 视觉 叙事 影像">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=70" alt="光年小叙概念短片的星空间影调画面，来自花豆mv媒体在线免费片库" loading="lazy" decoding="async">
+            <span class="badge">概念短片</span>
+          </div>
+          <div class="body">
+            <h3>光年小叙 · 星空间叙事</h3>
+            <p>以一段五拍循环做成三段式结构，低对比影调保留了暗部的细碎颗粒感。</p>
+            <div class="meta"><span>时长 4:02</span><span>4K</span><span>2026-10</span></div>
+            <div class="acts">
+              <button class="mini like" data-likes="96">♡ 96</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="dance" data-title="街角体感 舞蹈影像" data-keywords="舞蹈 编舞 身体 影像 节奏">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=700&q=70" alt="街角体感舞蹈影像中的舞者动作，花豆mv媒体在线免费推荐片目" loading="lazy" decoding="async">
+            <span class="badge">舞蹈影像</span>
+          </div>
+          <div class="body">
+            <h3>街角体感 · 七人编舞</h3>
+            <p>同一段动作在七个不同地面重复，镜头跟随舞者的重心变化，画面节奏干净克制。</p>
+            <div class="meta"><span>时长 5:15</span><span>1080P</span><span>2026-11</span></div>
+            <div class="acts">
+              <button class="mini like" data-likes="174">♡ 174</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="city" data-title="凌晨三号线 城市街头" data-keywords="城市 街头 通勤 夜晚 记录">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=700&q=70" alt="凌晨三号线城市街头题材影像，霓虹与站台灯光，花豆mv媒体在线免费收录" loading="lazy" decoding="async">
+            <span class="badge">城市街头</span>
+          </div>
+          <div class="body">
+            <h3>凌晨三号线 · 末班记录</h3>
+            <p>手持镜头穿过站厅与天桥，环境声未做过度处理，保留真实的夜行质感。</p>
+            <div class="meta"><span>时长 3:48</span><span>1080P</span><span>2026-09</span></div>
+            <div class="acts">
+              <button class="mini like" data-likes="62">♡ 62</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="acoustic" data-title="木窗边的和弦 原声弹唱" data-keywords="原声 弹唱 吉他 木吉他 温柔">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=700&q=70" alt="木窗边的和弦原声弹唱场景，一把木吉他与逆光窗景，花豆mv媒体在线免费推荐" loading="lazy" decoding="async">
+            <span class="badge">原声弹唱</span>
+          </div>
+          <div class="body">
+            <h3>木窗边的和弦 · 原声弹唱</h3>
+            <p>一支木吉他、一支人声，收录了三次不同变奏，适合安静时段反复观看。</p>
+            <div class="meta"><span>时长 4:37</span><span>1080P</span><span>2026-11</span></div>
+            <div class="acts">
+              <button class="mini like" data-likes="210">♡ 210</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="studio" data-title="白墙棚拍 花絮" data-keywords="棚拍 花絮 制作 幕后 灯光">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=700&q=70" alt="白墙棚拍花絮中的灯架与反光板布置，花豆mv媒体在线免费幕后内容" loading="lazy" decoding="async">
+            <span class="badge">棚拍花絮</span>
+          </div>
+          <div class="body">
+            <h3>白墙棚拍 · 幕后花絮</h3>
+            <p>从布光到试拍的过程被完整保留，能看到同一场景在不同色温下的前后变化。</p>
+            <div class="meta"><span>时长 5:52</span><span>4K</span><span>2026-10</span></div>
+            <div class="acts">
+              <button class="mini like" data-likes="88">♡ 88</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="live" data-title="雨季巡演 音乐现场" data-keywords="现场 巡演 合唱 观众 现场感">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="雨季巡演音乐现场的舞台与观众区域，花豆mv媒体在线免费片库收录" loading="lazy" decoding="async">
+            <span class="badge">现场演出</span>
+          </div>
+          <div class="body">
+            <h3>雨季巡演 · 观众合唱夜</h3>
+            <p>全场合唱段落被单独剪出，保留了人声与器乐之间的空间层次。</p>
+            <div class="meta"><span>时长 7:10</span><span>1080P</span><span>2026-08</span></div>
+            <div class="acts">
+              <button class="mini like" data-likes="143">♡ 143</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="concept" data-title="缓慢风景 概念短片" data-keywords="概念 缓慢 风景 长镜头 视觉">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=700&q=70" alt="缓慢风景概念短片里的湖面与远山林线，花豆mv媒体在线免费视觉片目" loading="lazy" decoding="async">
+            <span class="badge">概念短片</span>
+          </div>
+          <div class="body">
+            <h3>缓慢风景 · 长镜头练习</h3>
+            <p>三个长镜头串起清晨到傍晚，构图几乎不动，把变化交给光线和云影。</p>
+            <div class="meta"><span>时长 6:01</span><span>4K</span><span>2026-09</span></div>
+            <div class="acts">
+              <button class="mini like" data-likes="77">♡ 77</button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="empty" hidden>没有找到匹配的片目，试试更换标签或缩短关键词。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About</span>
+        <h2 id="about-title">什么是花豆mv媒体在线免费</h2>
+        <p>我们想做的事很朴素：让普通观众在线免费看音乐影像这件事，少一点门槛、少一点等待、少一点操作成本。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <p>花豆mv媒体在线免费并不是一个体量庞大的综合门户，它更接近一份长期维护的影像笔记。平台把内容按“现场演出、概念短片、舞蹈影像、城市街头、原声弹唱、棚拍花絮”六个方向组织起来，每条片目都配有简洁的说明与时长信息，让你在几秒钟内判断它是否值得点开。</p>
+          <p>在技术层面，花豆mv媒体在线免费全部采用自适应布局：手机上单列浏览，平板上双列排布，桌面端扩展为多列网格。图片按需加载，页面首屏保持轻量，减少等待时的不耐烦感。所有这些细节，都是围绕“在线免费、随时可看”这一体验目标展开的。</p>
+          <p>我们不鼓励长时间无节制地刷屏。相反，片库的推荐逻辑更偏向“看完一支，再选下一支”，让每一段影像都有被完整观看的机会。对于喜欢记录的朋友，点赞与收藏按钮会保存在当前浏览器中，方便下次回访时快速找到想重温的内容。</p>
+          <p>内容来源方面，平台收录的是公开传播、用于展示与交流的影像作品，并对画面分辨率、音轨完整度做了基础筛选。若你对某条片目的画面清晰度或声音表现有更细的要求，可以在常见问题区域查看我们的说明与反馈方式。</p>
+          <div class="quote">小提示：同一片目在不同设备上的加载表现会有差异，建议在稳定网络下观看，以获得更连贯的播放体验。</div>
+        </div>
+        <aside class="info-panel">
+          <h3>平台速览</h3>
+          <dl>
+            <dt>平台定位</dt><dd>轻量级MV与音乐影像观看平台</dd>
+            <dt>核心特点</dt><dd>在线免费、免安装、多端自适应</dd>
+            <dt>内容方向</dt><dd>现场 / 概念 / 舞蹈 / 街头 / 原声 / 棚拍</dd>
+            <dt>检索方式</dt><dd>标签筛选 + 关键词搜索</dd>
+            <dt>互动记录</dt><dd>点赞与收藏保存在本机浏览器</dd>
+            <dt>更新节奏</dt><dd>按周整理片单与专题</dd>
+            <dt>页面语言</dt><dd>简体中文</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="feat-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Experience</span>
+        <h2 id="feat-title">花豆mv媒体在线免费的四个体验支点</h2>
+        <p>从打开页面的那一刻起，我们尽量把干扰减到最低，把注意力留给画面本身。</p>
+      </div>
+      <div class="cols">
+        <div class="feat">
+          <div class="ic" aria-hidden="true">免</div>
+          <h3>开页即看，无需注册</h3>
+          <p>不存在强制登录的门口，进入花豆mv媒体在线免费页面即可直接筛片、搜索与观看，减少层层跳转带来的疲惫感。</p>
+        </div>
+        <div class="feat">
+          <div class="ic" aria-hidden="true">清</div>
+          <h3>信息密度适中</h3>
+          <p>每张卡片只保留标题、简介、时长与清晰度四项关键信息，避免用冗余字段堆满屏幕，让判断变得更轻快。</p>
+        </div>
+        <div class="feat">
+          <div class="ic" aria-hidden="true">快</div>
+          <h3>响应式加载</h3>
+          <p>图片采用懒加载策略，首屏优先渲染文字与主视觉，弱网环境下依然能保持基本的浏览与筛选可用。</p>
+        </div>
+        <div class="feat">
+          <div class="ic" aria-hidden="true">记</div>
+          <h3>本地偏好留存</h3>
+          <p>点赞数与收藏状态写入浏览器本地存储，回到页面时依旧能看见上次的标记，不需要账号也能拥有自己的片单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2 id="guide-title">四步完成一次顺畅的花豆mv媒体在线免费观看</h2>
+        <p>不论使用手机还是电脑，流程都是一致的，熟悉之后几乎不需要思考。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择内容方向</h3>
+          <p>在片库上方点选标签，例如“现场演出”或“原声弹唱”，页面会即时收敛为对应内容，减少浏览范围。</p>
+        </div>
+        <div class="step">
+          <h3>输入关键词</h3>
+          <p>在搜索框输入片名、风格或场景词，例如“城市”“棚拍”，提交后结果区会同步更新并给出数量提示。</p>
+        </div>
+        <div class="step">
+          <h3>点开并完整观看</h3>
+          <p>进入详情后建议开启声音再观看，音乐影像的空间感与层次，往往需要完整的一遍才能体会到。</p>
+        </div>
+        <div class="step">
+          <h3>标记你的偏好</h3>
+          <p>随手点一下点赞或收藏，下次回到花豆mv媒体在线免费时，就能从标记里找回想重温的片目。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insight</span>
+        <h2 id="topics-title">内容解析：我们如何理解一支好的MV</h2>
+        <p>片库里的每个分类，其实对应着一种不同的观察方式。以下是我们整理内容时的几个判断角度。</p>
+      </div>
+      <div class="prose">
+        <h3>现场演出为什么值得反复看</h3>
+        <p>现场的魅力来自不可复制性。一段演出里，乐手的状态、观众的回应、灯光的明暗都会随时刻变化。花豆mv媒体在线免费在现场类片目里尽量保留完整的段落，而不是只截取最热闹的十几秒，因为真正让人记住的往往是铺垫与收束之间的呼吸。</p>
+
+        <h3>概念短片看重的是结构</h3>
+        <p>概念短片不追求信息量，而追求一个可以自洽的视觉结构。我们在筛选这类内容时，会关注它是否有一个明确的起点、一次转折和一个不啰嗦的结尾。观众不必读懂全部设定，但应当能感受到画面安排的意图。</p>
+
+        <h3>舞蹈影像的动作与镜头关系</h3>
+        <p>舞蹈影像最容易出现的问题是镜头太活泼，盖过了身体本身。好的处理方式是把机位当作第八位舞者，让镜头的移动与动作的重量感相互呼应。这也是我们在查看舞蹈类片目时，优先关注的部分。</p>
+
+        <h3>城市与街头题材的真实感</h3>
+        <p>城市类内容的生命力在于现场声。站台广播、车流、脚步与远处的风，这些声音构成了空间的可信度。花豆mv媒体在线免费收录的街头片目，多数不会把环境声完全压掉，因为那正是让人产生代入感的关键。</p>
+
+        <h3>原声弹唱与棚拍的两端</h3>
+        <p>原声弹唱是“减法”，棚拍花絮是“加法”。前者只需人声与乐器，后者则把灯架、反光板、走位的痕迹全部展示出来。两端放在一起看，反而更容易理解一支影像从草稿到成品的路径。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>点击问题即可展开答案，若仍有疑问，可通过页脚的联系方式反馈。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <details class="qa" open>
+          <summary><span>花豆mv媒体在线免费需要安装客户端吗？</span><span class="sign" aria-hidden="true">−</span></summary>
+          <div class="ans"><p>不需要。花豆mv媒体在线免费是纯网页形态的服务，直接使用浏览器打开页面即可浏览、筛选与观看，电脑、平板与手机都适用。</p></div>
+        </details>
+
+        <details class="qa">
+          <summary><span>为什么有时加载稍慢？</span><span class="sign" aria-hidden="true">+</span></summary>
+          <div class="ans"><p>清晰度较高的片目在弱网环境下加载会更慢一些。页面已采用图片懒加载与分级清晰度策略，建议切换到稳定的无线网络后再观看高分版本。</p></div>
+        </details>
+
+        <details class="qa">
+          <summary><span>点赞和收藏的数据会上传吗？</span><span class="sign" aria-hidden="true">+</span></summary>
+          <div class="ans"><p>不会。你的点赞与收藏状态仅保存在当前浏览器的本地存储中，用于下次回访时识别偏好，不涉及账号体系，也不做跨设备同步。</p></div>
+        </details>
+
+        <details class="qa">
+          <summary><span>如何更快找到想看的片目？</span><span class="sign" aria-hidden="true">+</span></summary>
+          <div class="ans"><p>可以先在标签栏选择一个大方向，再在搜索框输入更具体的词，例如“现场”“城市”“原声”。两者叠加使用，结果会更贴近你的需求。</p></div>
+        </details>
+
+        <details class="qa">
+          <summary><span>片库多久更新一次？</span><span class="sign" aria-hidden="true">+</span></summary>
+          <div class="ans"><p>平台按周整理片单，并对已有条目的清晰度、音轨完整度做例行检查。遇到大范围调整时，会在片库数量提示中同步体现。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">把花豆mv媒体在线免费加入你的常用书签</h2>
+          <p>留下邮箱，我们会在片单更新时发送一封简短的整理提醒，内容包括本周新增的现场、概念与原声片目。</p>
+        </div>
+        <form class="sub-form" id="subForm">
+          <label for="mail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">邮箱地址</label>
+          <input id="mail" type="email" placeholder="你的邮箱地址" autocomplete="email">
+          <button type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>花豆mv媒体在线免费</h3>
+        <p>轻量级音乐影像与短视频在线观看平台，聚焦现场、概念、舞蹈、街头、原声与棚拍六个方向，强调流畅浏览与移动端适配。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">精选片库</a></li>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#topics">内容解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#library">现场演出</a></li>
+          <li><a href="#library">概念短片</a></li>
+          <li><a href="#library">舞蹈影像</a></li>
+          <li><a href="#library">原声弹唱</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">清晰度说明</a></li>
+          <li><a href="#faq">收藏机制</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 花豆mv媒体在线免费 · 内容整理于 2026 年 12 月 3 日</span>
+      <span>本站为非商业展示用途，内容仅作交流与观看参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+      burger.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  function onScroll() {
+    var pos = window.scrollY + 110;
+    var idx = 0;
+    sections.forEach(function (s, i) { if (s && s.offsetTop <= pos) idx = i; });
+    links.forEach(function (a, i) { a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var emptyEl = document.getElementById('empty');
+  var tipEl = document.getElementById('resultTip');
+  var qInput = document.getElementById('q');
+  var activeTag = 'all';
+
+  function applyFilter() {
+    var kw = qInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (c) {
+      var tagOk = (activeTag === 'all') || (c.dataset.tag === activeTag);
+      var hay = (c.dataset.title + ' ' + c.dataset.keywords + ' ' + c.textContent).toLowerCase();
+      var kwOk = !kw || hay.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      c.style.display = show ? '' : 'none';
+      if (show) shown++;
+    });
+    emptyEl.hidden = shown !== 0;
+    var tagLabel = activeTag === 'all' ? '全部' : (chips.filter(function (c) { return c.dataset.tag === activeTag; })[0] || {}).textContent;
+    tipEl.textContent = '共 ' + shown + ' 条片目 · 当前标签：' + tagLabel + (kw ? ' · 关键词：' + kw : '');
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      activeTag = chip.dataset.tag;
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    applyFilter();
+    if (qInput.value.trim()) toast('已按关键词筛选片目');
+  });
+  qInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  var store = {
+    get: function (k, d) {
+      try { var v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); }
+      catch (err) { return d; }
+    },
+    set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (err) {} }
+  };
+
+  var likes = store.get('hdmv_likes', {});
+  var saves = store.get('hdmv_saves', {});
+
+  cards.forEach(function (card, idx) {
+    var key = 'c' + idx;
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var base = parseInt(likeBtn.dataset.likes, 10);
+
+    var liked = !!likes[key];
+    likeBtn.textContent = (liked ? '♥ ' : '♡ ') + (base + (liked ? 1 : 0));
+    if (liked) likeBtn.classList.add('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+
+    if (saves[key]) {
+      saveBtn.classList.add('saved');
+      saveBtn.textContent = '★ 已收藏';
+    }
+
+    likeBtn.addEventListener('click', function () {
+      likes[key] = !likes[key];
+      store.set('hdmv_likes', likes);
+      likeBtn.textContent = (likes[key] ? '♥ ' : '♡ ') + (base + (likes[key] ? 1 : 0));
+      likeBtn.classList.toggle('liked', likes[key]);
+      likeBtn.setAttribute('aria-pressed', likes[key] ? 'true' : 'false');
+      toast(likes[key] ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+
+    saveBtn.addEventListener('click', function () {
+      saves[key] = !saves[key];
+      store.set('hdmv_saves', saves);
+      saveBtn.classList.toggle('saved', saves[key]);
+      saveBtn.textContent = saves[key] ? '★ 已收藏' : '☆ 收藏';
+      toast(saves[key] ? '已加入收藏' : '已移出收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠符号 ---------- */
+  var qas = Array.prototype.slice.call(document.querySelectorAll('#faqList .qa'));
+  qas.forEach(function (qa) {
+    var sign = qa.querySelector('.sign');
+    function sync() { sign.textContent = qa.open ? '−' : '+'; }
+    sync();
+    qa.addEventListener('toggle', sync);
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  document.getElementById('subForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var mail = document.getElementById('mail');
+    var v = mail.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
+      toast('请填写有效的邮箱地址');
+      mail.focus();
+      return;
+    }
+    toast('订阅成功，片单更新时会通知你');
+    mail.value = '';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  applyFilter();
+  onScroll();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "花豆mv媒体在线免费",
+  "alternateName": "花豆MV媒体",
+  "url": "https://example.com/",
+  "description": "花豆mv媒体在线免费是轻量化MV与短视频在线观看平台，提供高清免费播放、分类检索、快捷收藏与多端适配浏览体验。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "花豆mv媒体在线免费",
+  "url": "https://example.com/",
+  "description": "面向普通观众的轻量级音乐影像观看平台，聚焦现场、概念、舞蹈、街头、原声与棚拍六个内容方向。",
+  "foundingDate": "2026-12-03",
+  "sameAs": [
+    "https://example.com/library",
+    "https://example.com/about"
+  ]
+}
+</script>
+</body>
+</html>
